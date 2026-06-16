@@ -1,0 +1,8 @@
+{
+  "name": "se-demo-talk-track",
+  "version": "1.0.0",
+  "description": "Generate demo talk tracks that connect every click in a live Snowflake demo to customer value.",
+  "author": { "name": "Louise De Leyritz", "url": "https://github.com/sfc-gh-ldeleyritz" },
+  "skills": "skills",
+  "hooks": "hooks/hooks.json"
+}
